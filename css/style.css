@@ -159,3 +159,11 @@ img.toile{height:auto;object-fit:contain;border:0;box-shadow:none;background:non
 .infos-cols{text-align:center}
 @media (min-width:901px){.infos-cols{padding:0 64px 40px}}
 @media (max-width:520px){.infos .label{font-size:18px}}
+/* ===== Accessibilité : focus visible et lien d'évitement ===== */
+a:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--brun);outline-offset:3px}
+.skip-link{position:absolute;left:-9999px;top:0;padding:10px 18px;background:var(--brun);color:var(--beige-clair);font-size:15px}
+.skip-link:focus{left:16px;top:16px;z-index:20}
+main:focus{outline:none}
+
+/* ===== Événement : mois et année plus grands ===== */
+.date-grand+.label{font-size:16px;letter-spacing:.2em}
